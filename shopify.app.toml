@@ -1,0 +1,18 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "37898e3341e12271f34f607a721ad8dd"
+name = "my-custom-quiz"
+application_url = "https://my-custom-quiz.gadget.app/api/shopify/install-or-render"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+[webhooks]
+api_version = "2026-01"
+
+[auth]
+redirect_urls = [
+  "https://my-custom-quiz.gadget.app/api/connections/auth/shopify/callback"
+]
